@@ -31,6 +31,14 @@ A personal website presented as a LucasArts-style point-and-click adventure, in 
 
 Built with React, TypeScript and a small custom canvas engine, and made with AI agents (Claude Code and OpenAI Codex) under my direction. [Read how it was built](https://github.com/floroz/retro-game-portfolio/blob/main/docs/blog/v2-revamp.md).
 
+### 📖 [Beyond Syntax](https://github.com/floroz/beyond-syntax) - Interactive essays on software engineering
+
+**[beyond-syntax.pages.dev](https://beyond-syntax.pages.dev/)**
+
+You save a new shipping address, refresh the page and see the old one. Did the save fail? [Try the experiment](https://beyond-syntax.pages.dev/#example) and choose which database to read from. You’ll see how long the read takes and which address comes back.
+
+I built Beyond Syntax to help engineers practice explaining design trade-offs. Each lesson lets you make a decision, see what happens and change one assumption to see if you’d choose differently. The essays are written in MDX, with interactive examples built in React and TypeScript.
+
 ### 🧮 [CalcolaFisco.com](https://www.calcolafisco.com) - Italian Tax Calculator Suite
 
 **[Live Demo](https://www.calcolafisco.com)**
