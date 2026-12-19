@@ -22,6 +22,16 @@ I put this philosophy into practice across the full stack by delivering modern f
 Outside of my day to day work, I like solving problems and playing around with new technologies.
 Check my pinned repositories to know more about my personal work.
 
+### 🐙 [Day of the Tentacle 3D](https://github.com/floroz/day-of-the-tentacle-3d-experiment) - From 40 frames to a playable mansion
+
+**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](https://github.com/floroz/day-of-the-tentacle-3d-experiment#comparison-reel)
+
+What happens when you turn the camera in a room that was only ever drawn from one angle? I picked 40 frames from a _Day of the Tentacle_ walkthrough and directed a team of Codex agents to rebuild Edison Mansion in 3D. In this unofficial fan project, you can switch between Bernard, Hoagie and Laverne, explore **18 locations** and solve inventory puzzles in your browser.
+
+[![Bernard beside a vending machine spilling coins across the hallway. Day of the Tentacle Remastered on the left, my playable 3D version on the right.](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/screenshots/hallway.jpg)](https://dott3d.danieletortora.com/)
+
+We modeled the rooms and characters in Blender. Three.js renders them in real time with WebGL 2. Even picking up a flier took two teams, one working on animation and the other on inventory. I had separate agents press **Esc** just before Bernard’s fingers touched the paper. The flier had to stay in the rack and out of his inventory. [How I built and tested it](https://github.com/floroz/day-of-the-tentacle-3d-experiment#how-i-built-it).
+
 ### 🎮 [Retro Game Portfolio](https://github.com/floroz/retro-game-portfolio) - A portfolio disguised as a 90s point-and-click adventure
 
 
