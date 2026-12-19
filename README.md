@@ -24,9 +24,9 @@ Check my pinned repositories to know more about my personal work.
 
 ### 🐙 [Day of the Tentacle 3D](https://github.com/floroz/day-of-the-tentacle-3d-experiment) - Orchestrating AI agents with Astra 6.3
 
-**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](https://github.com/floroz/day-of-the-tentacle-3d-experiment#comparison-reel)
+**[Play on desktop](https://dott3d.danieletortora.com/)** · [Read the technical article](https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/STORY.md)
 
-I designed a multi-agent workflow with **Astra 6.3** to turn 40 reference frames from _Day of the Tentacle_ into a playable 3D mansion. In Codex, **supervisors** split the work among teams of **executors** building rooms, characters and game mechanics in parallel. Independent **reviewers** decided which scenes matched the original, while **testers** played through the mansion in the browser.
+I used **Astra 6.3** in **Codex** to build a 3D version of Edison Mansion from _Day of the Tentacle_ that you can explore in your browser. I asked one agent to coordinate the whole project without writing any game code. While teams built rooms in parallel, independent reviewers checked each scene against frames from the original game.
 
 [![Bernard beside a vending machine spilling coins across the hallway. Day of the Tentacle Remastered on the left, my playable 3D version on the right.](https://raw.githubusercontent.com/floroz/day-of-the-tentacle-3d-experiment/main/screenshots/hallway.jpg)](https://dott3d.danieletortora.com/)
 
