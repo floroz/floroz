@@ -22,6 +22,18 @@ I put this philosophy into practice across the full stack by delivering modern f
 Outside of my day to day work, I like solving problems and playing around with new technologies.
 Check my pinned repositories to know more about my personal work.
 
+### 🏎️ Formula 1 Simulator - Built by parallel AI agents with Opus 5.6
+
+**[Play on desktop](https://f1.danieletortora.com/)**
+
+A Formula 1 racing game that runs in your browser: Monaco by day, Singapore at night, the ten 2025 cars and seven AI rivals.
+
+I built it with **Opus 5.6** and **Grok Build cloud agents**. One agent coordinates and up to eight work in parallel, each owning one part: circuits, physics, rivals, cars, sound. Separate reviewers test-drive the game and send work back.
+
+[![Four pictures from the game: the starting grid in Monaco by day, cars racing towards the Singapore skyline at night, the view from a Ferrari cockpit in Monaco, and a Ferrari beside a red and white kerb in Singapore.](https://raw.githubusercontent.com/floroz/floroz/master/images/formula-1-simulator.jpg)](https://f1.danieletortora.com/)
+
+Both cities are built from **real map data** and rendered live with Three.js. The physics runs **240 times a second**, and crashes are worked out centimetre by centimetre: each part absorbs energy until it breaks, which changes both how the car looks and how it drives. An unofficial fan project.
+
 ### 🐙 [Day of the Tentacle 3D](https://github.com/floroz/day-of-the-tentacle-3d-experiment) - Orchestrating AI agents with Astra 6.3
 
 **[Play on desktop](https://dott3d.danieletortora.com/)** · [Read the technical article](https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/STORY.md)
