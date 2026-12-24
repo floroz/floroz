@@ -22,9 +22,9 @@ I put this philosophy into practice across the full stack by delivering modern f
 Outside of my day to day work, I like solving problems and playing around with new technologies.
 Check my pinned repositories to know more about my personal work.
 
-### 🏎️ Formula 1 Simulator - Built by parallel AI agents with Opus 5.6
+### 🏎️ [Formula 1 Simulator](https://github.com/floroz/formula-1-simulator) - Built by parallel AI agents with Opus 5.6
 
-**[Play on desktop](https://f1.danieletortora.com/)**
+**[Play on desktop](https://f1.danieletortora.com/)** · [How the graphics and physics work](https://github.com/floroz/formula-1-simulator#readme)
 
 A Formula 1 racing game that runs in your browser: Monaco by day, Singapore at night, the ten 2025 cars and seven AI rivals.
 
